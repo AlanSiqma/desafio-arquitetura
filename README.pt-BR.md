@@ -1,5 +1,7 @@
 # Desafio de Arquitetura - Microservices
 
+[Read in English](README.md)
+
 ## Objetivo
 
 Esta solução implementa uma arquitetura de microserviços para controle de lançamentos financeiros e consolidação diária do fluxo de caixa.
@@ -337,7 +339,7 @@ Após a exclusão, o lançamento permanece na projeção MongoDB marcado como ex
 
 Na raiz da solução:
 
-    dotnet test
+    dotnet test src/DesafioArquitetura.sln
 
 Resultado esperado da suíte atual:
 
@@ -633,7 +635,7 @@ O realm utilizado é:
 
 ### 4. Executar os testes
 
-    dotnet test
+    dotnet test src/DesafioArquitetura.sln
 
 ### 5. Importar o Postman
 
